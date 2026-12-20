@@ -75,6 +75,12 @@
   </section>
 
   <section data-view="heute" id="v-heute">
+    <div class="card waitcard" id="waitCard" hidden>
+      <h2 id="waitTitle">Warte auf die andere</h2>
+      <p class="sub">Schick ihr diesen Paar-Code. Sie tippt ihn in der App unter „Code eingeben“ ein.</p>
+      <div class="bigcode" id="waitCode"></div>
+      <div class="row"><button class="btn" id="shareCode" type="button">Code teilen</button></div>
+    </div>
     <a class="card minitree" href="#baum" id="miniTree">
       <div class="mt" id="treeMini" aria-hidden="true"></div>
       <div><h2 id="miniTitle">Euer Baum</h2><p class="sub" id="miniText"></p></div>
@@ -146,6 +152,18 @@
 
   <section data-view="verlauf" id="v-verlauf">
     <div class="card">
+      <h2>Unser Tagebuch</h2>
+      <p class="sub">Alle Tage, wie es euch ging.</p>
+    </div>
+    <ul class="feed" id="logFeed"></ul>
+    <h2 class="sect">Einstellungen</h2>
+    <div class="card">
+      <h2>Eure Verbindung</h2>
+      <p class="sub">Paar-Code: <b id="codeShow"></b></p>
+      <p class="note">Diesen Code gibt die andere bei sich ein. Behaltet ihn für euch.</p>
+      <div class="row"><button class="btn ghost" id="copyCode" type="button">Code kopieren</button><button class="btn ghost" id="leave" type="button">Verbindung trennen</button></div>
+    </div>
+      <div class="card">
       <h2>Unser Song</h2>
       <p class="sub" id="songInfo">Wähl eine Musikdatei von deinem Handy, z. B. euren Song. Sie bleibt nur auf diesem Gerät.</p>
       <div class="row">
@@ -160,18 +178,7 @@
       <h2>Aussehen</h2>
       <div class="pick skins" id="skinPick"><button type="button" data-skin="herbst">Herbst</button><button type="button" data-skin="winter">Winter</button></div>
     </div>
-    <div class="card">
-      <h2>Unser Tagebuch</h2>
-      <p class="sub">Alle Tage, wie es euch ging.</p>
-    </div>
-    <ul class="feed" id="logFeed"></ul>
-    <div class="card" style="margin-top:16px">
-      <h2>Eure Verbindung</h2>
-      <p class="sub">Paar-Code: <b id="codeShow"></b></p>
-      <p class="note">Diesen Code gibt die andere bei sich ein. Behaltet ihn für euch.</p>
-      <div class="row"><button class="btn ghost" id="copyCode" type="button">Code kopieren</button><button class="btn ghost" id="leave" type="button">Verbindung trennen</button></div>
-    </div>
-  </section>
+</section>
 </main>
 
 <nav aria-label="Bereiche" id="nav" hidden>
